@@ -1,126 +1,260 @@
 {
-  "updated": "2026-12-01T20:20:01.744Z",
+  "updated": "2026-12-03T01:31:11.916Z",
   "matches": [
     {
-      "id": "b011bd71-4a41-4f4b-9a2f-f6fe2b462675",
-      "series": "Syed Mushtaq Ali Trophy Elite",
+      "id": "04a45005-5ec7-4378-aae4-4ae387c51e05",
+      "series": "Sheffield Shield",
       "matchNo": "",
-      "format": "T20",
+      "format": "Test",
       "teamA": {
-        "name": "Delhi",
-        "code": "DEL",
+        "name": "South Australia",
+        "code": "SAUS",
+        "color": "#1e3a8a",
+        "logo": "https://g.cricapi.com/iapi/84-637993500332119314.webp?w=96"
+      },
+      "teamB": {
+        "name": "Tasmania",
+        "code": "TAS",
         "color": "#9f1239",
-        "logo": "https://g.cricapi.com/iapi/19-637897791252425890.png?w=96"
-      },
-      "teamB": {
-        "name": "Vidarbha",
-        "code": "VID",
-        "color": "#4338ca",
-        "logo": "https://g.cricapi.com/iapi/97-637897807024164117.png?w=96"
+        "logo": "https://g.cricapi.com/iapi/88-637987559070396403.webp?w=96"
       },
       "venue": "",
-      "time": "2026-12-02T00:00:00.000Z",
+      "time": "2026-12-03T00:00:00.000Z",
       "prediction": "",
       "confidence": null,
-      "status": "upcoming",
+      "status": "live",
       "result": "pending"
     },
     {
-      "id": "0169091e-07b4-4ccb-9347-d4d03f97bdfa",
-      "series": "Syed Mushtaq Ali Trophy Elite",
+      "id": "60f36fb6-3b99-4f5a-83b0-2fb16269061b",
+      "series": "Womens Big Bash League",
       "matchNo": "",
       "format": "T20",
       "teamA": {
-        "name": "Baroda",
-        "code": "BRD",
-        "color": "#4338ca",
-        "logo": "https://g.cricapi.com/iapi/11-637897788547716432.png?w=96"
-      },
-      "teamB": {
-        "name": "Kerala",
-        "code": "KER",
+        "name": "Brisbane Heat Women",
+        "code": "BH-W",
         "color": "#dc2626",
-        "logo": "https://g.cricapi.com/iapi/39-637897797224429950.png?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-02T03:30:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "upcoming",
-      "result": "pending"
-    },
-    {
-      "id": "d3e8888e-e81c-4d6d-9ce0-cb4c99512b56",
-      "series": "Syed Mushtaq Ali Trophy Elite",
-      "matchNo": "",
-      "format": "T20",
-      "teamA": {
-        "name": "Andhra",
-        "code": "AP",
-        "color": "#1d4ed8",
-        "logo": "https://g.cricapi.com/iapi/2-637897787068768481.png?w=96"
+        "logo": "https://g.cricapi.com/iapi/2625-638040173617905942.webp?w=96"
       },
       "teamB": {
-        "name": "Rajasthan",
-        "code": "RAJ",
-        "color": "#dc2626",
-        "logo": "https://g.cricapi.com/iapi/76-637897803285904034.png?w=96"
+        "name": "Perth Scorchers Women",
+        "code": "PS-W",
+        "color": "#1e3a8a",
+        "logo": "https://g.cricapi.com/iapi/2656-638040167042932787.webp?w=96"
       },
       "venue": "",
-      "time": "2026-12-02T08:00:00.000Z",
+      "time": "2026-12-03T00:00:00.000Z",
       "prediction": "",
       "confidence": null,
-      "status": "upcoming",
+      "status": "live",
       "result": "pending"
     },
     {
-      "id": "c2978f95-2e4d-4e65-ae7e-b644f53c57e5",
-      "series": "England tour of Australia",
+      "id": "d370c360-03cd-4995-8130-b0c725902668",
+      "series": "CSA Four-Day Series Division One",
       "matchNo": "",
-      "format": "T20",
+      "format": "Test",
       "teamA": {
-        "name": "Australia",
-        "code": "AUS",
-        "color": "#1d4ed8",
-        "logo": "https://g.cricapi.com/iapi/6-637877070670541994.webp?w=96"
+        "name": "Lions",
+        "code": "LION",
+        "color": "#ea580c",
+        "logo": "https://g.cricapi.com/iapi/43-638016114998237773.webp?w=96"
       },
       "teamB": {
-        "name": "England",
-        "code": "ENG",
-        "color": "#4338ca",
-        "logo": "https://g.cricapi.com/iapi/23-637877072894080569.webp?w=96"
+        "name": "Titans",
+        "code": "TITN",
+        "color": "#ea580c",
+        "logo": "https://g.cricapi.com/iapi/89-637987557693726758.webp?w=96"
       },
       "venue": "",
-      "time": "2026-12-02T08:15:00.000Z",
+      "time": "2026-12-03T08:00:00.000Z",
       "prediction": "",
       "confidence": null,
       "status": "upcoming",
       "result": "pending"
     },
     {
-      "id": "94f16098-7388-4bbd-8e5a-100ad4878fa7",
+      "id": "b6ff743c-3cf1-4b12-ab2c-a2f54825a2e8",
+      "series": "CSA Four-Day Series Division One",
+      "matchNo": "",
+      "format": "Test",
+      "teamA": {
+        "name": "Boland",
+        "code": "BL",
+        "color": "#0f766e"
+      },
+      "teamB": {
+        "name": "Dolphins",
+        "code": "DOL",
+        "color": "#0369a1"
+      },
+      "venue": "",
+      "time": "2026-12-03T08:00:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "32246fda-cf60-4944-a6f2-35aaa17ae770",
+      "series": "CSA Four-Day Series Division One",
+      "matchNo": "",
+      "format": "Test",
+      "teamA": {
+        "name": "Knights",
+        "code": "KNG",
+        "color": "#be185d",
+        "logo": "https://g.cricapi.com/iapi/40-637992688759741358.webp?w=96"
+      },
+      "teamB": {
+        "name": "Warriors",
+        "code": "WAR",
+        "color": "#b91c1c",
+        "logo": "https://g.cricapi.com/iapi/98-637987556857963180.webp?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-03T08:00:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "d46b5a96-532f-4477-962f-02a6d708ddf2",
       "series": "Indian Softball Cricket League",
       "matchNo": "",
       "format": "T20",
       "teamA": {
-        "name": "Bihar Rising",
-        "code": "BIH",
-        "color": "#ca8a04"
+        "name": "Andhra Warriors",
+        "code": "AND",
+        "color": "#b91c1c"
       },
       "teamB": {
-        "name": "JK Northern Warriors",
-        "code": "JK ",
-        "color": "#be185d"
+        "name": "Chandigarh Royal Strikers",
+        "code": "CHA",
+        "color": "#0369a1"
       },
       "venue": "",
-      "time": "2026-12-02T09:30:00.000Z",
+      "time": "2026-12-03T09:30:00.000Z",
       "prediction": "",
       "confidence": null,
       "status": "upcoming",
       "result": "pending"
     },
     {
-      "id": "9d546d12-9d21-48ea-812d-116a14a9da03",
+      "id": "af203c06-3bd3-45e2-ad6a-bcb16dfd3b38",
+      "series": "Super 90 League",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "Delhi Royals",
+        "code": "DR",
+        "color": "#1d4ed8"
+      },
+      "teamB": {
+        "name": "Punjab Titans",
+        "code": "PUN",
+        "color": "#0369a1"
+      },
+      "venue": "",
+      "time": "2026-12-03T11:00:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "ec3e59b2-a50b-4557-9df0-f9a1a88807de",
+      "series": "Indian Softball Cricket League",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "Od Kalinga Knights",
+        "code": "OD ",
+        "color": "#1d4ed8"
+      },
+      "teamB": {
+        "name": "Wb Maa Dugga Warriors",
+        "code": "WB ",
+        "color": "#4338ca"
+      },
+      "venue": "",
+      "time": "2026-12-03T11:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "9783d4aa-7323-4c52-bbab-1c6d174effc6",
+      "series": "England Women U19 tour of India",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "England Women U19",
+        "code": "ENGW",
+        "color": "#ca8a04",
+        "logo": "https://g.cricapi.com/iapi/4213-638101638135932984.webp?w=96"
+      },
+      "teamB": {
+        "name": "India Women U19",
+        "code": "IND ",
+        "color": "#15803d",
+        "logo": "https://g.cricapi.com/iapi/3831-638101641377822973.webp?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-03T12:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "5a5d0243-a858-4e11-9cc2-1bfdb8ae7809",
+      "series": "England A Women tour of India",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "England A Women",
+        "code": "ENG",
+        "color": "#0f766e"
+      },
+      "teamB": {
+        "name": "India A Women",
+        "code": "IND-",
+        "color": "#be185d"
+      },
+      "venue": "",
+      "time": "2026-12-03T12:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "1498f760-0f02-44e7-bb1a-3716786b48df",
+      "series": "Indian Softball Cricket League",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "Assam Rhinos",
+        "code": "ASS",
+        "color": "#15803d"
+      },
+      "teamB": {
+        "name": "Gujarat Gladiators",
+        "code": "GUJ",
+        "color": "#9f1239"
+      },
+      "venue": "",
+      "time": "2026-12-03T13:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "c776f80c-7f68-42e7-90e7-b988a7563214",
       "series": "International League T20",
       "matchNo": "",
       "format": "T20",
@@ -131,105 +265,35 @@
         "logo": "https://g.cricapi.com/iapi/4145-638110225298133133.webp?w=96"
       },
       "teamB": {
-        "name": "Desert Vipers",
-        "code": "DV",
-        "color": "#ca8a04",
-        "logo": "https://g.cricapi.com/iapi/4212-638109569038938002.webp?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-02T10:00:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "upcoming",
-      "result": "pending"
-    },
-    {
-      "id": "3e1dffda-4176-4deb-bf6e-c001a4f3b1e8",
-      "series": "Syed Mushtaq Ali Trophy Elite",
-      "matchNo": "",
-      "format": "T20",
-      "teamA": {
-        "name": "Mumbai",
-        "code": "MUM",
-        "color": "#0369a1",
-        "logo": "https://g.cricapi.com/iapi/51-637897800490404099.png?w=96"
-      },
-      "teamB": {
-        "name": "Punjab",
-        "code": "PUN",
-        "color": "#15803d",
-        "logo": "https://g.cricapi.com/iapi/72-637897801965344275.png?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-02T11:00:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "upcoming",
-      "result": "pending"
-    },
-    {
-      "id": "26b60f50-3c11-49f8-a351-b0205c85dc37",
-      "series": "Indian Softball Cricket League",
-      "matchNo": "",
-      "format": "T20",
-      "teamA": {
-        "name": "Andhra Warriors",
-        "code": "AND",
-        "color": "#b91c1c"
-      },
-      "teamB": {
-        "name": "Haryana Phoenix",
-        "code": "HAR",
-        "color": "#7c3aed"
-      },
-      "venue": "",
-      "time": "2026-12-02T11:30:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "upcoming",
-      "result": "pending"
-    },
-    {
-      "id": "20ee5a61-39ae-413b-ae03-e078aed2a292",
-      "series": "Indian Softball Cricket League",
-      "matchNo": "",
-      "format": "T20",
-      "teamA": {
-        "name": "Chandigarh Royal Strikers",
-        "code": "CHA",
-        "color": "#0369a1"
-      },
-      "teamB": {
-        "name": "Up Kings",
-        "code": "UP ",
-        "color": "#ea580c"
-      },
-      "venue": "",
-      "time": "2026-12-02T13:30:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "upcoming",
-      "result": "pending"
-    },
-    {
-      "id": "dd83a768-ebe7-436d-9d41-d162b9cb9589",
-      "series": "International League T20",
-      "matchNo": "",
-      "format": "T20",
-      "teamA": {
-        "name": "Dubai Capitals",
-        "code": "DC",
-        "color": "#15803d",
-        "logo": "https://g.cricapi.com/iapi/4146-638110225098125522.webp?w=96"
-      },
-      "teamB": {
-        "name": "MI Emirates",
-        "code": "MIE",
+        "name": "Gulf Giants",
+        "code": "GG",
         "color": "#be185d",
-        "logo": "https://g.cricapi.com/iapi/4188-638109569572908011.webp?w=96"
+        "logo": "https://g.cricapi.com/iapi/4187-638109569782687927.webp?w=96"
       },
       "venue": "",
-      "time": "2026-12-02T14:30:00.000Z",
+      "time": "2026-12-03T14:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "9b7bd6b5-5746-4da2-9ea3-4294002e96fe",
+      "series": "Indian Softball Cricket League",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "Himachal Titans",
+        "code": "HIM",
+        "color": "#15803d"
+      },
+      "teamB": {
+        "name": "Up Purvanchal",
+        "code": "UP ",
+        "color": "#86198f"
+      },
+      "venue": "",
+      "time": "2026-12-03T15:30:00.000Z",
       "prediction": "",
       "confidence": null,
       "status": "upcoming",
