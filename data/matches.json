@@ -1,272 +1,102 @@
 {
-  "updated": "2026-12-14T18:24:44.985Z",
+  "updated": "2026-12-15T22:33:39.549Z",
   "matches": [
     {
-      "id": "a79b20fd-e023-4594-bef5-f7042b3dc1b4",
-      "series": "ICC Cricket World Cup Qualifier Play-off",
+      "id": "41e5f6de-bb7c-45bf-9d04-fd9c7979c3de",
+      "series": "Plunket Shield",
       "matchNo": "",
-      "format": "T20",
+      "format": "Test",
       "teamA": {
-        "name": "Canada",
-        "code": "CAN",
-        "color": "#dc2626",
-        "logo": "https://g.cricapi.com/iapi/14-637877085850526611.webp?w=96"
-      },
-      "teamB": {
-        "name": "Nepal",
-        "code": "NEP",
-        "color": "#ca8a04",
-        "logo": "https://g.cricapi.com/iapi/54-637877084789981539.webp?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-14T03:15:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "done",
-      "result": "pending"
-    },
-    {
-      "id": "0ce25bee-5ab6-4edb-a8a1-4ef3718e1f46",
-      "series": "ICC Cricket World Cup Qualifier Play-off",
-      "matchNo": "",
-      "format": "T20",
-      "teamA": {
-        "name": "Jersey",
-        "code": "JER",
-        "color": "#1d4ed8",
-        "logo": "https://g.cricapi.com/iapi/619-637877088641021958.webp?w=96"
-      },
-      "teamB": {
-        "name": "Namibia",
-        "code": "NAM",
-        "color": "#86198f",
-        "logo": "https://g.cricapi.com/iapi/53-637877082656229722.webp?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-14T03:15:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "done",
-      "result": "pending"
-    },
-    {
-      "id": "6b764a03-cefd-445e-9af1-2f3de1363eea",
-      "series": "Vijay Hazare Trophy Elite",
-      "matchNo": "",
-      "format": "ODI",
-      "teamA": {
-        "name": "Karnataka",
-        "code": "KAR",
-        "color": "#15803d",
-        "logo": "https://g.cricapi.com/iapi/38-637897796420763611.png?w=96"
-      },
-      "teamB": {
-        "name": "Tripura",
-        "code": "TRI",
-        "color": "#16a34a",
-        "logo": "https://g.cricapi.com/iapi/90-637897805085647315.png?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-14T03:30:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "done",
-      "result": "pending"
-    },
-    {
-      "id": "84ede10e-a5b7-4705-826c-230db6988f63",
-      "series": "Vijay Hazare Trophy Elite",
-      "matchNo": "",
-      "format": "ODI",
-      "teamA": {
-        "name": "Bihar",
-        "code": "BIH",
-        "color": "#15803d",
-        "logo": "https://g.cricapi.com/iapi/13-637897789593616439.png?w=96"
-      },
-      "teamB": {
-        "name": "Tamil Nadu",
-        "code": "TN",
-        "color": "#b91c1c",
-        "logo": "https://g.cricapi.com/iapi/87-637897804625426972.png?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-14T03:30:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "done",
-      "result": "pending"
-    },
-    {
-      "id": "407c246c-6395-4f43-abca-2276dc3d5f8d",
-      "series": "Vijay Hazare Trophy Elite",
-      "matchNo": "",
-      "format": "ODI",
-      "teamA": {
-        "name": "Bengal",
-        "code": "BEN",
+        "name": "Auckland",
+        "code": "AKL",
         "color": "#ea580c",
-        "logo": "https://g.cricapi.com/iapi/12-637897789312826453.png?w=96"
+        "logo": "https://g.cricapi.com/iapi/5-637993557414710285.webp?w=96"
       },
       "teamB": {
-        "name": "Uttar Pradesh",
-        "code": "UP",
-        "color": "#86198f",
-        "logo": "https://g.cricapi.com/iapi/94-637897806676935322.png?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-14T03:30:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "done",
-      "result": "pending"
-    },
-    {
-      "id": "f247d9bf-5c8a-4912-af37-1416827fe797",
-      "series": "Vijay Hazare Trophy Elite",
-      "matchNo": "",
-      "format": "ODI",
-      "teamA": {
-        "name": "Baroda",
-        "code": "BRD",
-        "color": "#4338ca",
-        "logo": "https://g.cricapi.com/iapi/11-637897788547716432.png?w=96"
-      },
-      "teamB": {
-        "name": "Vidarbha",
-        "code": "VID",
-        "color": "#4338ca",
-        "logo": "https://g.cricapi.com/iapi/97-637897807024164117.png?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-14T03:30:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "done",
-      "result": "pending"
-    },
-    {
-      "id": "50f9d47a-1c79-4770-9ef3-04d2e82cb636",
-      "series": "Vijay Hazare Trophy Elite",
-      "matchNo": "",
-      "format": "ODI",
-      "teamA": {
-        "name": "Chhattisgarh",
-        "code": "CG",
-        "color": "#0f766e",
-        "logo": "https://g.cricapi.com/iapi/18-637897790441171438.png?w=96"
-      },
-      "teamB": {
-        "name": "Maharashtra",
-        "code": "MAH",
-        "color": "#15803d",
-        "logo": "https://g.cricapi.com/iapi/45-637897797960178569.png?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-14T03:30:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "done",
-      "result": "pending"
-    },
-    {
-      "id": "9440a994-f4f9-4b71-9e7b-03ce7d5d179c",
-      "series": "Vijay Hazare Trophy Elite",
-      "matchNo": "",
-      "format": "ODI",
-      "teamA": {
-        "name": "Jharkhand",
-        "code": "JHKD",
-        "color": "#86198f",
-        "logo": "https://g.cricapi.com/iapi/36-637897796049905291.png?w=96"
-      },
-      "teamB": {
-        "name": "Saurashtra",
-        "code": "SAUR",
-        "color": "#0f766e",
-        "logo": "https://g.cricapi.com/iapi/78-637897803602821716.png?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-14T03:30:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "done",
-      "result": "pending"
-    },
-    {
-      "id": "8f1bb3cc-79e5-4a55-a7cf-44ffb7fcd524",
-      "series": "Vijay Hazare Trophy Elite",
-      "matchNo": "",
-      "format": "ODI",
-      "teamA": {
-        "name": "Himachal Pradesh",
-        "code": "HP",
+        "name": "Central Districts",
+        "code": "CD",
         "color": "#a16207",
-        "logo": "https://g.cricapi.com/iapi/29-637897794090988497.png?w=96"
-      },
-      "teamB": {
-        "name": "Punjab",
-        "code": "PUN",
-        "color": "#15803d",
-        "logo": "https://g.cricapi.com/iapi/72-637897801965344275.png?w=96"
+        "logo": "https://g.cricapi.com/iapi/16-637993517837161031.webp?w=96"
       },
       "venue": "",
-      "time": "2026-12-14T03:30:00.000Z",
+      "time": "2026-12-15T21:30:00.000Z",
       "prediction": "",
       "confidence": null,
-      "status": "done",
+      "status": "live",
       "result": "pending"
     },
     {
-      "id": "e24b899e-0094-48af-90d0-3ff961601fd8",
+      "id": "8b7e180f-a5a3-4245-96bc-2a785f4af02f",
+      "series": "Plunket Shield",
+      "matchNo": "",
+      "format": "Test",
+      "teamA": {
+        "name": "Canterbury",
+        "code": "CAN",
+        "color": "#86198f",
+        "logo": "https://g.cricapi.com/iapi/15-637993523929449827.webp?w=96"
+      },
+      "teamB": {
+        "name": "Wellington",
+        "code": "WEL",
+        "color": "#16a34a",
+        "logo": "https://g.cricapi.com/iapi/99-637987556014883021.webp?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-15T21:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "live",
+      "result": "pending"
+    },
+    {
+      "id": "87ad9f67-630c-43ef-8226-27c275817994",
+      "series": "Plunket Shield",
+      "matchNo": "",
+      "format": "Test",
+      "teamA": {
+        "name": "Northern Districts",
+        "code": "ND",
+        "color": "#b91c1c"
+      },
+      "teamB": {
+        "name": "Otago",
+        "code": "OTG",
+        "color": "#ca8a04"
+      },
+      "venue": "",
+      "time": "2026-12-15T21:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "live",
+      "result": "pending"
+    },
+    {
+      "id": "c01bee15-ee17-456a-bf86-f90fccff1422",
       "series": "Vijay Hazare Trophy Elite",
       "matchNo": "",
       "format": "ODI",
       "teamA": {
-        "name": "Assam",
-        "code": "ASM",
-        "color": "#1e3a8a",
-        "logo": "https://g.cricapi.com/iapi/4-637897788303626448.png?w=96"
+        "name": "Jammu and Kashmir",
+        "code": "JK",
+        "color": "#1d4ed8",
+        "logo": "https://g.cricapi.com/iapi/35-637897795101008676.png?w=96"
       },
       "teamB": {
-        "name": "Kerala",
-        "code": "KER",
-        "color": "#dc2626",
-        "logo": "https://g.cricapi.com/iapi/39-637897797224429950.png?w=96"
+        "name": "Mumbai",
+        "code": "MUM",
+        "color": "#0369a1",
+        "logo": "https://g.cricapi.com/iapi/51-637897800490404099.png?w=96"
       },
       "venue": "",
-      "time": "2026-12-14T03:30:00.000Z",
+      "time": "2026-12-16T03:30:00.000Z",
       "prediction": "",
       "confidence": null,
-      "status": "done",
+      "status": "upcoming",
       "result": "pending"
     },
     {
-      "id": "6f33b7cd-dbc9-4cf9-84c0-39bee48bd7e4",
-      "series": "Vijay Hazare Trophy Elite",
-      "matchNo": "",
-      "format": "ODI",
-      "teamA": {
-        "name": "Delhi",
-        "code": "DEL",
-        "color": "#9f1239",
-        "logo": "https://g.cricapi.com/iapi/19-637897791252425890.png?w=96"
-      },
-      "teamB": {
-        "name": "Goa",
-        "code": "GOA",
-        "color": "#4338ca",
-        "logo": "https://g.cricapi.com/iapi/26-637897792202678375.png?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-14T03:30:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "done",
-      "result": "pending"
-    },
-    {
-      "id": "3c284155-d42a-4387-a46f-cf29fb24ee24",
+      "id": "5d5a26c9-f58f-4c06-8958-f53bf352cd4b",
       "series": "Vijay Hazare Trophy Elite",
       "matchNo": "",
       "format": "ODI",
@@ -277,116 +107,140 @@
         "logo": "https://g.cricapi.com/iapi/2-637897787068768481.png?w=96"
       },
       "teamB": {
-        "name": "Madhya Pradesh",
-        "code": "MP",
-        "color": "#0369a1",
-        "logo": "https://g.cricapi.com/iapi/44-637897797618832180.png?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-14T03:30:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "done",
-      "result": "pending"
-    },
-    {
-      "id": "9b64f49d-a2bd-44bd-9066-c3dada58a7ad",
-      "series": "Vijay Hazare Trophy Elite",
-      "matchNo": "",
-      "format": "ODI",
-      "teamA": {
-        "name": "Gujarat",
-        "code": "GUJ",
-        "color": "#1d4ed8",
-        "logo": "https://g.cricapi.com/iapi/27-637897792592204662.png?w=96"
-      },
-      "teamB": {
-        "name": "Jammu and Kashmir",
-        "code": "JK",
-        "color": "#1d4ed8",
-        "logo": "https://g.cricapi.com/iapi/35-637897795101008676.png?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-14T03:30:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "done",
-      "result": "pending"
-    },
-    {
-      "id": "8b67f22a-cccd-44e3-a5f4-c335b7f80d21",
-      "series": "Vijay Hazare Trophy Elite",
-      "matchNo": "",
-      "format": "ODI",
-      "teamA": {
-        "name": "Odisha",
-        "code": "ODSA",
-        "color": "#0f766e",
-        "logo": "https://g.cricapi.com/iapi/63-637897801546556330.png?w=96"
-      },
-      "teamB": {
-        "name": "Puducherry",
-        "code": "PDC",
-        "color": "#16a34a",
-        "logo": "https://g.cricapi.com/iapi/71-637897802638820789.png?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-14T03:30:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "done",
-      "result": "pending"
-    },
-    {
-      "id": "87de7c25-cf9b-4640-96ad-8f88f246e623",
-      "series": "Vijay Hazare Trophy Elite",
-      "matchNo": "",
-      "format": "ODI",
-      "teamA": {
-        "name": "Mumbai",
-        "code": "MUM",
-        "color": "#0369a1",
-        "logo": "https://g.cricapi.com/iapi/51-637897800490404099.png?w=96"
-      },
-      "teamB": {
-        "name": "Services",
-        "code": "SER",
-        "color": "#dc2626",
-        "logo": "https://g.cricapi.com/iapi/80-637897803943638638.png?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-14T03:30:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "done",
-      "result": "pending"
-    },
-    {
-      "id": "9c52ff6d-14fc-48ac-b10b-7b57ad2433fc",
-      "series": "Vijay Hazare Trophy Elite",
-      "matchNo": "",
-      "format": "ODI",
-      "teamA": {
         "name": "Railways",
         "code": "RLYS",
         "color": "#be185d",
         "logo": "https://g.cricapi.com/iapi/75-637897802979231020.png?w=96"
       },
-      "teamB": {
-        "name": "Uttarakhand",
-        "code": "UTK",
-        "color": "#16a34a",
-        "logo": "https://g.cricapi.com/iapi/95-637897806132002810.png?w=96"
-      },
       "venue": "",
-      "time": "2026-12-14T03:30:00.000Z",
+      "time": "2026-12-16T03:30:00.000Z",
       "prediction": "",
       "confidence": null,
-      "status": "done",
+      "status": "upcoming",
       "result": "pending"
     },
     {
-      "id": "5fbe4b71-df15-4cb5-94a8-7835fd27f35c",
+      "id": "666076e8-b6a8-4993-948d-f441a889b177",
+      "series": "Vijay Hazare Trophy Elite",
+      "matchNo": "",
+      "format": "ODI",
+      "teamA": {
+        "name": "Baroda",
+        "code": "BRD",
+        "color": "#4338ca",
+        "logo": "https://g.cricapi.com/iapi/11-637897788547716432.png?w=96"
+      },
+      "teamB": {
+        "name": "Bihar",
+        "code": "BIH",
+        "color": "#15803d",
+        "logo": "https://g.cricapi.com/iapi/13-637897789593616439.png?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-16T03:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "3eec9cbc-1130-4702-ad05-472ab1cc71d2",
+      "series": "Vijay Hazare Trophy Elite",
+      "matchNo": "",
+      "format": "ODI",
+      "teamA": {
+        "name": "Puducherry",
+        "code": "PDC",
+        "color": "#16a34a",
+        "logo": "https://g.cricapi.com/iapi/71-637897802638820789.png?w=96"
+      },
+      "teamB": {
+        "name": "Tripura",
+        "code": "TRI",
+        "color": "#16a34a",
+        "logo": "https://g.cricapi.com/iapi/90-637897805085647315.png?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-16T03:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "3fbdef75-bfb0-4deb-8040-43aeb7d6df53",
+      "series": "Vijay Hazare Trophy Elite",
+      "matchNo": "",
+      "format": "ODI",
+      "teamA": {
+        "name": "Maharashtra",
+        "code": "MAH",
+        "color": "#15803d",
+        "logo": "https://g.cricapi.com/iapi/45-637897797960178569.png?w=96"
+      },
+      "teamB": {
+        "name": "Rajasthan",
+        "code": "RAJ",
+        "color": "#dc2626",
+        "logo": "https://g.cricapi.com/iapi/76-637897803285904034.png?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-16T03:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "05cd8e37-2d0e-4544-a9b5-222fa7d902a1",
+      "series": "Vijay Hazare Trophy Elite",
+      "matchNo": "",
+      "format": "ODI",
+      "teamA": {
+        "name": "Delhi",
+        "code": "DEL",
+        "color": "#9f1239",
+        "logo": "https://g.cricapi.com/iapi/19-637897791252425890.png?w=96"
+      },
+      "teamB": {
+        "name": "Punjab",
+        "code": "PUN",
+        "color": "#15803d",
+        "logo": "https://g.cricapi.com/iapi/72-637897801965344275.png?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-16T03:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "e3002e14-010e-4321-98d5-1fa9f409f7c6",
+      "series": "Vijay Hazare Trophy Elite",
+      "matchNo": "",
+      "format": "ODI",
+      "teamA": {
+        "name": "Kerala",
+        "code": "KER",
+        "color": "#dc2626",
+        "logo": "https://g.cricapi.com/iapi/39-637897797224429950.png?w=96"
+      },
+      "teamB": {
+        "name": "Uttar Pradesh",
+        "code": "UP",
+        "color": "#86198f",
+        "logo": "https://g.cricapi.com/iapi/94-637897806676935322.png?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-16T03:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "8b2e68c1-cd6c-4046-b7bd-0ef472298f17",
       "series": "Vijay Hazare Trophy Elite",
       "matchNo": "",
       "format": "ODI",
@@ -397,20 +251,92 @@
         "logo": "https://g.cricapi.com/iapi/17-637897790786615930.png?w=96"
       },
       "teamB": {
-        "name": "Rajasthan",
-        "code": "RAJ",
-        "color": "#dc2626",
-        "logo": "https://g.cricapi.com/iapi/76-637897803285904034.png?w=96"
+        "name": "Himachal Pradesh",
+        "code": "HP",
+        "color": "#a16207",
+        "logo": "https://g.cricapi.com/iapi/29-637897794090988497.png?w=96"
       },
       "venue": "",
-      "time": "2026-12-14T03:30:00.000Z",
+      "time": "2026-12-16T03:30:00.000Z",
       "prediction": "",
       "confidence": null,
-      "status": "done",
+      "status": "upcoming",
       "result": "pending"
     },
     {
-      "id": "e3b7108b-ba09-4b1b-879a-68ee5365c2fc",
+      "id": "eb4c043c-0b03-4556-b755-eda29539ecc5",
+      "series": "Vijay Hazare Trophy Elite",
+      "matchNo": "",
+      "format": "ODI",
+      "teamA": {
+        "name": "Bengal",
+        "code": "BEN",
+        "color": "#ea580c",
+        "logo": "https://g.cricapi.com/iapi/12-637897789312826453.png?w=96"
+      },
+      "teamB": {
+        "name": "Karnataka",
+        "code": "KAR",
+        "color": "#15803d",
+        "logo": "https://g.cricapi.com/iapi/38-637897796420763611.png?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-16T03:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "9eafc8e6-1aa4-4a2d-9abe-ddcb447e849f",
+      "series": "Vijay Hazare Trophy Elite",
+      "matchNo": "",
+      "format": "ODI",
+      "teamA": {
+        "name": "Hyderabad",
+        "code": "HYD",
+        "color": "#ca8a04",
+        "logo": "https://g.cricapi.com/iapi/30-637897794525321433.png?w=96"
+      },
+      "teamB": {
+        "name": "Services",
+        "code": "SER",
+        "color": "#dc2626",
+        "logo": "https://g.cricapi.com/iapi/80-637897803943638638.png?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-16T03:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "5d8d5205-1f13-4586-8845-c1104224a735",
+      "series": "Vijay Hazare Trophy Elite",
+      "matchNo": "",
+      "format": "ODI",
+      "teamA": {
+        "name": "Tamil Nadu",
+        "code": "TN",
+        "color": "#b91c1c",
+        "logo": "https://g.cricapi.com/iapi/87-637897804625426972.png?w=96"
+      },
+      "teamB": {
+        "name": "Uttarakhand",
+        "code": "UTK",
+        "color": "#16a34a",
+        "logo": "https://g.cricapi.com/iapi/95-637897806132002810.png?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-16T03:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "8ba315ad-7ff4-4a17-9386-c00f5e82508b",
       "series": "Vijay Hazare Trophy Elite",
       "matchNo": "",
       "format": "ODI",
@@ -421,44 +347,164 @@
         "logo": "https://g.cricapi.com/iapi/28-637897793655542496.png?w=96"
       },
       "teamB": {
-        "name": "Hyderabad",
-        "code": "HYD",
-        "color": "#ca8a04",
-        "logo": "https://g.cricapi.com/iapi/30-637897794525321433.png?w=96"
+        "name": "Jharkhand",
+        "code": "JHKD",
+        "color": "#86198f",
+        "logo": "https://g.cricapi.com/iapi/36-637897796049905291.png?w=96"
       },
       "venue": "",
-      "time": "2026-12-14T03:30:00.000Z",
+      "time": "2026-12-16T03:30:00.000Z",
       "prediction": "",
       "confidence": null,
-      "status": "done",
+      "status": "upcoming",
       "result": "pending"
     },
     {
-      "id": "0307db6d-f85b-401c-92bd-330cab8844aa",
+      "id": "74e03302-46a4-4ab3-9142-b2743d8d429b",
+      "series": "Vijay Hazare Trophy Elite",
+      "matchNo": "",
+      "format": "ODI",
+      "teamA": {
+        "name": "Gujarat",
+        "code": "GUJ",
+        "color": "#1d4ed8",
+        "logo": "https://g.cricapi.com/iapi/27-637897792592204662.png?w=96"
+      },
+      "teamB": {
+        "name": "Saurashtra",
+        "code": "SAUR",
+        "color": "#0f766e",
+        "logo": "https://g.cricapi.com/iapi/78-637897803602821716.png?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-16T03:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "3505b936-b928-469b-a045-92a556024068",
+      "series": "Vijay Hazare Trophy Elite",
+      "matchNo": "",
+      "format": "ODI",
+      "teamA": {
+        "name": "Assam",
+        "code": "ASM",
+        "color": "#1e3a8a",
+        "logo": "https://g.cricapi.com/iapi/4-637897788303626448.png?w=96"
+      },
+      "teamB": {
+        "name": "Odisha",
+        "code": "ODSA",
+        "color": "#0f766e",
+        "logo": "https://g.cricapi.com/iapi/63-637897801546556330.png?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-16T03:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "4babb803-b1fa-4b92-b2bf-6907c91a800c",
+      "series": "Vijay Hazare Trophy Elite",
+      "matchNo": "",
+      "format": "ODI",
+      "teamA": {
+        "name": "Chhattisgarh",
+        "code": "CG",
+        "color": "#0f766e",
+        "logo": "https://g.cricapi.com/iapi/18-637897790441171438.png?w=96"
+      },
+      "teamB": {
+        "name": "Goa",
+        "code": "GOA",
+        "color": "#4338ca",
+        "logo": "https://g.cricapi.com/iapi/26-637897792202678375.png?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-16T03:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "482332c2-749c-4cd8-95fe-5f0347de53fb",
+      "series": "Vijay Hazare Trophy Elite",
+      "matchNo": "",
+      "format": "ODI",
+      "teamA": {
+        "name": "Madhya Pradesh",
+        "code": "MP",
+        "color": "#0369a1",
+        "logo": "https://g.cricapi.com/iapi/44-637897797618832180.png?w=96"
+      },
+      "teamB": {
+        "name": "Vidarbha",
+        "code": "VID",
+        "color": "#4338ca",
+        "logo": "https://g.cricapi.com/iapi/97-637897807024164117.png?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-16T03:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "7cfcdc62-401d-461c-bf5a-064a8544dd34",
+      "series": "Bhutan T20I Tri-Series",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "Bahrain",
+        "code": "BHR",
+        "color": "#1e3a8a",
+        "logo": "https://g.cricapi.com/iapi/8-637864920538411089.webp?w=96"
+      },
+      "teamB": {
+        "name": "Maldives",
+        "code": "MDV",
+        "color": "#ea580c",
+        "logo": "https://g.cricapi.com/iapi/626-637874526857495616.webp?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-16T03:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "9e80155c-eb75-4ac4-bbe6-0135b39facb3",
       "series": "Vijay Hazare Trophy Plate",
       "matchNo": "",
       "format": "ODI",
       "teamA": {
-        "name": "Meghalaya",
-        "code": "MGLY",
-        "color": "#0369a1",
-        "logo": "https://g.cricapi.com/iapi/47-637897799109677927.png?w=96"
+        "name": "Manipur",
+        "code": "MNP",
+        "color": "#dc2626",
+        "logo": "https://g.cricapi.com/iapi/46-637897798559839649.png?w=96"
       },
       "teamB": {
-        "name": "Nagaland",
-        "code": "NGL",
-        "color": "#0f766e",
-        "logo": "https://g.cricapi.com/iapi/52-637897800938942974.png?w=96"
+        "name": "Sikkim",
+        "code": "SKM",
+        "color": "#a16207",
+        "logo": "https://g.cricapi.com/iapi/81-637897804239198149.png?w=96"
       },
       "venue": "",
-      "time": "2026-12-14T03:30:00.000Z",
+      "time": "2026-12-16T03:30:00.000Z",
       "prediction": "",
       "confidence": null,
-      "status": "done",
+      "status": "upcoming",
       "result": "pending"
     },
     {
-      "id": "2a4e4d33-323b-4854-bf4d-678af7d4c36e",
+      "id": "6358890a-ca55-48c3-a790-ede5df969689",
       "series": "Vijay Hazare Trophy Plate",
       "matchNo": "",
       "format": "ODI",
@@ -469,90 +515,44 @@
         "logo": "https://g.cricapi.com/iapi/3-637897787732978973.png?w=96"
       },
       "teamB": {
-        "name": "Manipur",
-        "code": "MNP",
-        "color": "#dc2626",
-        "logo": "https://g.cricapi.com/iapi/46-637897798559839649.png?w=96"
+        "name": "Nagaland",
+        "code": "NGL",
+        "color": "#0f766e",
+        "logo": "https://g.cricapi.com/iapi/52-637897800938942974.png?w=96"
       },
       "venue": "",
-      "time": "2026-12-14T03:30:00.000Z",
+      "time": "2026-12-16T03:30:00.000Z",
       "prediction": "",
       "confidence": null,
-      "status": "done",
+      "status": "upcoming",
       "result": "pending"
     },
     {
-      "id": "4143c3d2-2dd9-45f6-bc54-4c28bd197a8f",
+      "id": "aa125b4d-8ba0-4d4b-89d6-59425179f41e",
       "series": "Vijay Hazare Trophy Plate",
       "matchNo": "",
       "format": "ODI",
       "teamA": {
+        "name": "Meghalaya",
+        "code": "MGLY",
+        "color": "#0369a1",
+        "logo": "https://g.cricapi.com/iapi/47-637897799109677927.png?w=96"
+      },
+      "teamB": {
         "name": "Mizoram",
         "code": "MIZ",
         "color": "#1e3a8a",
         "logo": "https://g.cricapi.com/iapi/48-637897799543539926.png?w=96"
       },
-      "teamB": {
-        "name": "Sikkim",
-        "code": "SKM",
-        "color": "#a16207",
-        "logo": "https://g.cricapi.com/iapi/81-637897804239198149.png?w=96"
-      },
       "venue": "",
-      "time": "2026-12-14T03:30:00.000Z",
+      "time": "2026-12-16T03:30:00.000Z",
       "prediction": "",
       "confidence": null,
-      "status": "done",
+      "status": "upcoming",
       "result": "pending"
     },
     {
-      "id": "5c824904-623b-43cf-b431-6a01fe5a8886",
-      "series": "ACC Women's U19 Asia Cup",
-      "matchNo": "",
-      "format": "T20",
-      "teamA": {
-        "name": "Sri Lanka Women U19",
-        "code": "SLW-",
-        "color": "#ca8a04",
-        "logo": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=96"
-      },
-      "teamB": {
-        "name": "United Arab Emirates Women U19",
-        "code": "UAEW",
-        "color": "#dc2626",
-        "logo": "https://g.cricapi.com/iapi/4192-638101638882923044.webp?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-14T04:30:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "done",
-      "result": "pending"
-    },
-    {
-      "id": "9cdb8867-f73f-4e77-a06a-733d47e45bd4",
-      "series": "England A Women tour of India",
-      "matchNo": "",
-      "format": "T20",
-      "teamA": {
-        "name": "England A Women",
-        "code": "ENG",
-        "color": "#0f766e"
-      },
-      "teamB": {
-        "name": "India A Women",
-        "code": "IND-",
-        "color": "#be185d"
-      },
-      "venue": "",
-      "time": "2026-12-14T08:30:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "done",
-      "result": "pending"
-    },
-    {
-      "id": "68cd621e-c22d-47cd-9b1d-9752fa22c1d7",
+      "id": "e205ac6d-eac9-4328-873f-244aa819a292",
       "series": "ACC Women's U19 Asia Cup",
       "matchNo": "",
       "format": "T20",
@@ -563,64 +563,140 @@
         "logo": "https://g.cricapi.com/iapi/4186-638101640087652963.png?w=96"
       },
       "teamB": {
+        "name": "United Arab Emirates Women U19",
+        "code": "UAEW",
+        "color": "#dc2626",
+        "logo": "https://g.cricapi.com/iapi/4192-638101638882923044.webp?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-16T04:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "7433f788-5153-4248-a7ec-ecf3ad91ab3b",
+      "series": "Bhutan T20I Tri-Series",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "Bahrain",
+        "code": "BHR",
+        "color": "#1e3a8a",
+        "logo": "https://g.cricapi.com/iapi/8-637864920538411089.webp?w=96"
+      },
+      "teamB": {
+        "name": "Bhutan",
+        "code": "BHU",
+        "color": "#15803d",
+        "logo": "https://g.cricapi.com/iapi/588-637928919038194137.png?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-16T07:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "2a855e06-1797-4c04-a14b-547b29b7f96d",
+      "series": "India Women tour of South Africa",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "India Women",
+        "code": "INDW",
+        "color": "#0369a1",
+        "logo": "https://g.cricapi.com/iapi/32-637877061328728555.webp?w=96"
+      },
+      "teamB": {
+        "name": "South Africa Women",
+        "code": "RSAW",
+        "color": "#86198f",
+        "logo": "https://g.cricapi.com/iapi/83-637877067733114809.webp?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-16T08:00:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "0b59f3a8-e5e2-4c6e-92f7-fbb54447d515",
+      "series": "Big Bash League",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "Adelaide Strikers",
+        "code": "ADS",
+        "color": "#1d4ed8",
+        "logo": "https://g.cricapi.com/iapi/105-637959255724791425.webp?w=96"
+      },
+      "teamB": {
+        "name": "Sydney Thunder",
+        "code": "SYT",
+        "color": "#0f766e",
+        "logo": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-16T08:15:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "09dba477-11e4-436f-888a-f50d835de2be",
+      "series": "Sri Lanka tour of India",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "India",
+        "code": "IND",
+        "color": "#ea580c",
+        "logo": "https://g.cricapi.com/iapi/31-637877061080567215.webp?w=96"
+      },
+      "teamB": {
+        "name": "Sri Lanka",
+        "code": "SL",
+        "color": "#4338ca",
+        "logo": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-16T08:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "f3f3e39c-a306-4e30-8d78-4d464f8e12f7",
+      "series": "ACC Women's U19 Asia Cup",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
         "name": "Nepal Women U19",
         "code": "NEP",
         "color": "#16a34a",
         "logo": "https://g.cricapi.com/iapi/54-637877084789981539.webp?w=96"
       },
-      "venue": "",
-      "time": "2026-12-14T09:00:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "done",
-      "result": "pending"
-    },
-    {
-      "id": "0c3dbe12-72dc-4d5f-93ac-c294dc5015cc",
-      "series": "Indian Softball Cricket League",
-      "matchNo": "",
-      "format": "T20",
-      "teamA": {
-        "name": "Chhattisgarh Cheetahs",
-        "code": "CHH",
-        "color": "#0369a1"
-      },
       "teamB": {
-        "name": "Vidarbha Kesari",
-        "code": "VID",
-        "color": "#be185d"
+        "name": "Sri Lanka Women U19",
+        "code": "SLW-",
+        "color": "#ca8a04",
+        "logo": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=96"
       },
       "venue": "",
-      "time": "2026-12-14T09:30:00.000Z",
+      "time": "2026-12-16T09:00:00.000Z",
       "prediction": "",
       "confidence": null,
-      "status": "done",
+      "status": "upcoming",
       "result": "pending"
     },
     {
-      "id": "a63ccf88-8daa-4d04-a32c-7f18bf4e75e4",
-      "series": "Indian Softball Cricket League",
-      "matchNo": "",
-      "format": "T20",
-      "teamA": {
-        "name": "Mumbai Royals",
-        "code": "MUM",
-        "color": "#ea580c"
-      },
-      "teamB": {
-        "name": "Rajasthani Yodhas",
-        "code": "RAJ",
-        "color": "#b91c1c"
-      },
-      "venue": "",
-      "time": "2026-12-14T11:30:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "done",
-      "result": "pending"
-    },
-    {
-      "id": "fbfd9bd3-7458-4e11-8f75-95deda81d807",
+      "id": "b836f89d-c3a0-4a4e-812a-7de5f690bd64",
       "series": "Indian Softball Cricket League",
       "matchNo": "",
       "format": "T20",
@@ -630,19 +706,85 @@
         "color": "#a16207"
       },
       "teamB": {
+        "name": "Mumbai Royals",
+        "code": "MUM",
+        "color": "#ea580c"
+      },
+      "venue": "",
+      "time": "2026-12-16T09:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "4ee2e2fc-565c-468d-8e22-df0ecc3973d8",
+      "series": "Indian Softball Cricket League",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "Karunada Gaja Pade",
+        "code": "KAR",
+        "color": "#a16207"
+      },
+      "teamB": {
+        "name": "Vidarbha Kesari",
+        "code": "VID",
+        "color": "#be185d"
+      },
+      "venue": "",
+      "time": "2026-12-16T11:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "ecba6f86-98f8-40d6-9a3b-048e04053b57",
+      "series": "Mali tour of Gambia",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "Gambia",
+        "code": "GAM",
+        "color": "#ea580c"
+      },
+      "teamB": {
+        "name": "Mali",
+        "code": "ML",
+        "color": "#b91c1c"
+      },
+      "venue": "",
+      "time": "2026-12-16T13:00:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "a3410e87-aed2-4123-9419-cd21e1752077",
+      "series": "Indian Softball Cricket League",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "Chhattisgarh Cheetahs",
+        "code": "CHH",
+        "color": "#0369a1"
+      },
+      "teamB": {
         "name": "Uttara Raptors",
         "code": "UTT",
         "color": "#0f766e"
       },
       "venue": "",
-      "time": "2026-12-14T13:30:00.000Z",
+      "time": "2026-12-16T13:30:00.000Z",
       "prediction": "",
       "confidence": null,
-      "status": "done",
+      "status": "upcoming",
       "result": "pending"
     },
     {
-      "id": "415adae3-e726-4beb-af59-ff4fcf030769",
+      "id": "f1a3a351-b0ca-4d77-bef9-53cf1ba74d56",
       "series": "International League T20",
       "matchNo": "",
       "format": "T20",
@@ -653,38 +795,38 @@
         "logo": "https://g.cricapi.com/iapi/4145-638110225298133133.webp?w=96"
       },
       "teamB": {
-        "name": "Dubai Capitals",
-        "code": "DC",
-        "color": "#15803d",
-        "logo": "https://g.cricapi.com/iapi/4146-638110225098125522.webp?w=96"
+        "name": "Gulf Giants",
+        "code": "GG",
+        "color": "#be185d",
+        "logo": "https://g.cricapi.com/iapi/4187-638109569782687927.webp?w=96"
       },
       "venue": "",
-      "time": "2026-12-14T14:30:00.000Z",
+      "time": "2026-12-16T14:30:00.000Z",
       "prediction": "",
       "confidence": null,
-      "status": "done",
+      "status": "upcoming",
       "result": "pending"
     },
     {
-      "id": "4a7a6371-ca8c-44fc-8d34-c08beba94bce",
+      "id": "9b314d00-f745-4b3a-9cd5-d977aa32c27a",
       "series": "Indian Softball Cricket League",
       "matchNo": "",
       "format": "T20",
       "teamA": {
-        "name": "Chhattisgarh Cheetahs",
-        "code": "CHH",
-        "color": "#0369a1"
+        "name": "Karunada Gajapade Karnataka",
+        "code": "KAR",
+        "color": "#9f1239"
       },
       "teamB": {
-        "name": "Kerala Kathakali Kings Xi",
-        "code": "KER",
-        "color": "#1e3a8a"
+        "name": "Rajasthani Yodhas",
+        "code": "RAJ",
+        "color": "#b91c1c"
       },
       "venue": "",
-      "time": "2026-12-14T15:30:00.000Z",
+      "time": "2026-12-16T15:30:00.000Z",
       "prediction": "",
       "confidence": null,
-      "status": "done",
+      "status": "upcoming",
       "result": "pending"
     }
   ]
