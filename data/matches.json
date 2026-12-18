@@ -1,295 +1,303 @@
 {
-  "updated": "2026-12-17T09:12:26.801Z",
+  "updated": "2026-12-18T09:05:33.557Z",
   "matches": [
     {
-      "id": "180e1d99-7962-4254-87be-4388b6fe7a05",
-      "series": "New Zealand tour of Australia",
-      "matchNo": "",
-      "format": "Test",
-      "teamA": {
-        "name": "Australia",
-        "code": "AUS",
-        "color": "#1d4ed8",
-        "logo": "https://g.cricapi.com/iapi/6-637877070670541994.webp?w=96"
-      },
-      "teamB": {
-        "name": "New Zealand",
-        "code": "NZ",
-        "color": "#b91c1c",
-        "logo": "https://g.cricapi.com/iapi/57-637877076980737903.webp?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-17T00:30:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "live",
-      "result": "pending"
-    },
-    {
-      "id": "e56f8d7e-6c8f-4e6b-9b8f-833e840aa750",
-      "series": "ICC Cricket World Cup Qualifier Play-off",
+      "id": "306bccba-98da-4e5f-a3c5-bbab33529fc8",
+      "series": "Bangladesh Women tour of New Zealand",
       "matchNo": "",
       "format": "T20",
       "teamA": {
-        "name": "Italy",
-        "code": "ITA",
-        "color": "#7c3aed",
-        "logo": "https://g.cricapi.com/iapi/617-637877089742553367.webp?w=96"
+        "name": "Bangladesh Women",
+        "code": "BANW",
+        "color": "#b91c1c",
+        "logo": "https://g.cricapi.com/iapi/10-637877074628008258.webp?w=96"
       },
       "teamB": {
-        "name": "Kuwait",
-        "code": "KUW",
+        "name": "New Zealand Women",
+        "code": "NZW",
         "color": "#16a34a",
-        "logo": "https://g.cricapi.com/iapi/621-637864920257551899.webp?w=96"
+        "logo": "https://g.cricapi.com/iapi/58-637877077173296488.webp?w=96"
       },
       "venue": "",
-      "time": "2026-12-17T03:15:00.000Z",
+      "time": "2026-12-18T02:00:00.000Z",
       "prediction": "",
       "confidence": null,
-      "status": "live",
+      "status": "done",
       "result": "pending"
     },
     {
-      "id": "7dc3948c-6806-4b8b-b371-244122da4e35",
+      "id": "ff71389b-754e-423d-a47b-ac9b25a863f3",
+      "series": "Quadrangular T20I Series in Thailand",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "Singapore",
+        "code": "SGP",
+        "color": "#ca8a04",
+        "logo": "https://g.cricapi.com/iapi/576-637877085561587712.webp?w=96"
+      },
+      "teamB": {
+        "name": "Thailand",
+        "code": "THAI",
+        "color": "#ea580c",
+        "logo": "https://g.cricapi.com/iapi/661-637873698140793668.webp?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-18T02:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "done",
+      "result": "pending"
+    },
+    {
+      "id": "93200033-1b23-4f9c-81d3-b6c19eac7469",
       "series": "ICC Cricket World Cup Qualifier Play-off",
       "matchNo": "",
       "format": "T20",
       "teamA": {
-        "name": "Canada",
-        "code": "CAN",
-        "color": "#dc2626",
-        "logo": "https://g.cricapi.com/iapi/14-637877085850526611.webp?w=96"
+        "name": "Uganda",
+        "code": "UGA",
+        "color": "#9f1239",
+        "logo": "https://g.cricapi.com/iapi/664-637877086718333803.webp?w=96"
       },
       "teamB": {
-        "name": "Jersey",
-        "code": "JER",
-        "color": "#1d4ed8",
-        "logo": "https://g.cricapi.com/iapi/619-637877088641021958.webp?w=96"
+        "name": "United Arab Emirates",
+        "code": "UAE",
+        "color": "#7c3aed",
+        "logo": "https://g.cricapi.com/iapi/92-637877081068315608.webp?w=96"
       },
       "venue": "",
-      "time": "2026-12-17T03:15:00.000Z",
+      "time": "2026-12-18T03:15:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "done",
+      "result": "pending"
+    },
+    {
+      "id": "43f5f06c-cf99-4e90-a3df-20292580c088",
+      "series": "ICC Cricket World Cup Qualifier Play-off",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "Namibia",
+        "code": "NAM",
+        "color": "#86198f",
+        "logo": "https://g.cricapi.com/iapi/53-637877082656229722.webp?w=96"
+      },
+      "teamB": {
+        "name": "Nepal",
+        "code": "NEP",
+        "color": "#ca8a04",
+        "logo": "https://g.cricapi.com/iapi/54-637877084789981539.webp?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-18T03:15:00.000Z",
       "prediction": "",
       "confidence": null,
       "status": "live",
       "result": "pending"
     },
     {
-      "id": "331337d2-5c24-4478-ad50-298525724c95",
-      "series": "England tour of South Africa",
+      "id": "5af4be56-eabb-4ba7-9eaa-a59822b77002",
+      "series": "Bhutan T20I Tri-Series",
       "matchNo": "",
       "format": "T20",
       "teamA": {
-        "name": "England",
-        "code": "ENG",
-        "color": "#4338ca",
-        "logo": "https://g.cricapi.com/iapi/23-637877072894080569.webp?w=96"
-      },
-      "teamB": {
-        "name": "South Africa",
-        "code": "RSA",
-        "color": "#1e3a8a",
-        "logo": "https://g.cricapi.com/iapi/82-637877071839088912.webp?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-17T08:00:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "live",
-      "result": "pending"
-    },
-    {
-      "id": "2846d225-e6d9-4dc9-ad48-cba80862e61c",
-      "series": "CSA Three-Day Series Division Two",
-      "matchNo": "",
-      "format": "T20",
-      "teamA": {
-        "name": "Limpopo",
-        "code": "LIMP",
-        "color": "#dc2626",
-        "logo": "https://g.cricapi.com/iapi/42-637991993542281273.webp?w=96"
-      },
-      "teamB": {
-        "name": "Mpumalanga Rhinos",
-        "code": "MPR",
+        "name": "Bhutan",
+        "code": "BHU",
         "color": "#15803d",
-        "logo": "https://g.cricapi.com/iapi/49-637991993271802283.webp?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-17T08:00:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "live",
-      "result": "pending"
-    },
-    {
-      "id": "96e889a4-a990-4622-996f-f077576e4459",
-      "series": "CSA Three-Day Series Division Two",
-      "matchNo": "",
-      "format": "T20",
-      "teamA": {
-        "name": "KwaZulu-Natal Inland Tuskers",
-        "code": "KWA",
-        "color": "#0369a1"
+        "logo": "https://g.cricapi.com/iapi/588-637928919038194137.png?w=96"
       },
       "teamB": {
-        "name": "Northern Cape",
-        "code": "NCAP",
-        "color": "#ea580c"
-      },
-      "venue": "",
-      "time": "2026-12-17T08:00:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "live",
-      "result": "pending"
-    },
-    {
-      "id": "32ce5c28-412d-48bf-9479-5bf3eeff5ac0",
-      "series": "CSA Three-Day Series Division Two",
-      "matchNo": "",
-      "format": "T20",
-      "teamA": {
-        "name": "Border",
-        "code": "BR",
-        "color": "#9f1239"
-      },
-      "teamB": {
-        "name": "Eastern Storm",
-        "code": "ESTO",
-        "color": "#1e3a8a"
-      },
-      "venue": "",
-      "time": "2026-12-17T08:00:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "live",
-      "result": "pending"
-    },
-    {
-      "id": "2383192f-ffaa-4a40-ad3d-ea8bc55594fd",
-      "series": "CSA Four-Day Series Division One",
-      "matchNo": "",
-      "format": "Test",
-      "teamA": {
-        "name": "Dolphins",
-        "code": "DOL",
-        "color": "#0369a1",
-        "logo": "https://g.cricapi.com/iapi/20-637993514627926036.webp?w=96"
-      },
-      "teamB": {
-        "name": "Titans",
-        "code": "TITN",
+        "name": "Maldives",
+        "code": "MDV",
         "color": "#ea580c",
-        "logo": "https://g.cricapi.com/iapi/89-637987557693726758.webp?w=96"
+        "logo": "https://g.cricapi.com/iapi/626-637874526857495616.webp?w=96"
       },
       "venue": "",
-      "time": "2026-12-17T08:00:00.000Z",
+      "time": "2026-12-18T03:30:00.000Z",
       "prediction": "",
       "confidence": null,
-      "status": "live",
+      "status": "done",
       "result": "pending"
     },
     {
-      "id": "8e2bc4d6-df09-499b-a0b5-ca97d03ca327",
-      "series": "CSA Four-Day Series Division One",
+      "id": "6a6b3f78-ab13-4799-969f-e893ee986ad1",
+      "series": "ACC Women's U19 Asia Cup",
       "matchNo": "",
-      "format": "Test",
+      "format": "T20",
       "teamA": {
-        "name": "Knights",
-        "code": "KNG",
-        "color": "#be185d"
+        "name": "Pakistan Women U19",
+        "code": "PAKW",
+        "color": "#0f766e",
+        "logo": "https://g.cricapi.com/iapi/4217-638101636632423042.webp?w=96"
       },
       "teamB": {
-        "name": "North West - Eastvaal Renault Dragons",
-        "code": "ERD",
-        "color": "#7c3aed"
+        "name": "Sri Lanka Women U19",
+        "code": "SLW-",
+        "color": "#ca8a04",
+        "logo": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=96"
       },
       "venue": "",
-      "time": "2026-12-17T08:00:00.000Z",
+      "time": "2026-12-18T04:30:00.000Z",
       "prediction": "",
       "confidence": null,
-      "status": "live",
+      "status": "done",
       "result": "pending"
     },
     {
-      "id": "335fbdc5-7ffa-4e54-9c70-917a86f12116",
-      "series": "CSA Four-Day Series Division One",
+      "id": "59dbb15c-ed9b-4e7e-ad3a-dfd8b10ac9a0",
+      "series": "Australia Women tour of Sri Lanka",
       "matchNo": "",
-      "format": "Test",
+      "format": "ODI",
       "teamA": {
-        "name": "Warriors",
-        "code": "WAR",
-        "color": "#b91c1c",
-        "logo": "https://g.cricapi.com/iapi/98-637987556857963180.webp?w=96"
-      },
-      "teamB": {
-        "name": "Western Province",
-        "code": "WPR",
+        "name": "Australia Women",
+        "code": "AUSW",
         "color": "#dc2626",
-        "logo": "https://g.cricapi.com/iapi/104-637987555401464222.webp?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-17T08:00:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "live",
-      "result": "pending"
-    },
-    {
-      "id": "b23136a2-7986-4c5d-960e-700f9d628b06",
-      "series": "CSA Four-Day Series Division One",
-      "matchNo": "",
-      "format": "Test",
-      "teamA": {
-        "name": "Boland",
-        "code": "BL",
-        "color": "#0f766e"
+        "logo": "https://g.cricapi.com/iapi/7-637877070884402012.webp?w=96"
       },
       "teamB": {
-        "name": "Lions",
-        "code": "LION",
-        "color": "#ea580c"
+        "name": "Sri Lanka Women",
+        "code": "SLW",
+        "color": "#ea580c",
+        "logo": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=96"
       },
       "venue": "",
-      "time": "2026-12-17T08:00:00.000Z",
+      "time": "2026-12-18T04:30:00.000Z",
       "prediction": "",
       "confidence": null,
       "status": "live",
       "result": "pending"
     },
     {
-      "id": "e98dc474-0a03-42c3-b3ad-98d4130a545c",
+      "id": "d6246e6f-b0b1-4608-a6a8-931ece30f40d",
+      "series": "Quadrangular T20I Series in Thailand",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "Philippines",
+        "code": "PHL",
+        "color": "#b91c1c",
+        "logo": "https://g.cricapi.com/iapi/70-637869112270788027.webp?w=96"
+      },
+      "teamB": {
+        "name": "Thailand",
+        "code": "THAI",
+        "color": "#ea580c",
+        "logo": "https://g.cricapi.com/iapi/661-637873698140793668.webp?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-18T06:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "live",
+      "result": "pending"
+    },
+    {
+      "id": "95b52ae0-b651-459e-80cf-f822fa95841a",
+      "series": "Bhutan T20I Tri-Series",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "Bahrain",
+        "code": "BHR",
+        "color": "#1e3a8a",
+        "logo": "https://g.cricapi.com/iapi/8-637864920538411089.webp?w=96"
+      },
+      "teamB": {
+        "name": "Maldives",
+        "code": "MDV",
+        "color": "#ea580c",
+        "logo": "https://g.cricapi.com/iapi/626-637874526857495616.webp?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-18T07:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "live",
+      "result": "pending"
+    },
+    {
+      "id": "f3d2705b-d37f-4818-a7d9-5e75e3eed867",
+      "series": "England Lions tour of South Africa",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "England Lions",
+        "code": "ENGL",
+        "color": "#1d4ed8",
+        "logo": "https://g.cricapi.com/iapi/1739-637934886041420623.webp?w=96"
+      },
+      "teamB": {
+        "name": "South Africa A",
+        "code": "SA-A",
+        "color": "#dc2626",
+        "logo": "https://g.cricapi.com/iapi/1132-637877069157056525.webp?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-18T08:00:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "live",
+      "result": "pending"
+    },
+    {
+      "id": "97ff2758-8055-4bf7-8c54-0c1663e9d87c",
       "series": "Big Bash League",
       "matchNo": "",
       "format": "T20",
       "teamA": {
-        "name": "Brisbane Heat",
-        "code": "BRH",
+        "name": "Adelaide Strikers",
+        "code": "ADS",
         "color": "#1d4ed8",
-        "logo": "https://g.cricapi.com/iapi/128-637957474274254899.webp?w=96"
+        "logo": "https://g.cricapi.com/iapi/105-637959255724791425.webp?w=96"
       },
       "teamB": {
-        "name": "Hobart Hurricanes",
-        "code": "HBH",
-        "color": "#a16207",
-        "logo": "https://g.cricapi.com/iapi/178-637945148636541193.webp?w=96"
+        "name": "Melbourne Stars",
+        "code": "MLS",
+        "color": "#be185d",
+        "logo": "https://g.cricapi.com/iapi/222-637940201967897016.webp?w=96"
       },
       "venue": "",
-      "time": "2026-12-17T08:15:00.000Z",
+      "time": "2026-12-18T08:15:00.000Z",
       "prediction": "",
       "confidence": null,
       "status": "live",
       "result": "pending"
     },
     {
-      "id": "4534b09e-f89e-4a1f-bb26-693c99f37760",
+      "id": "622bd9bd-3020-4f5a-a266-97a728c73dda",
+      "series": "ACC Women's U19 Asia Cup",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "Bangladesh Women U19",
+        "code": "BANW",
+        "color": "#dc2626",
+        "logo": "https://g.cricapi.com/iapi/4186-638101640087652963.png?w=96"
+      },
+      "teamB": {
+        "name": "India Women U19",
+        "code": "IND ",
+        "color": "#15803d",
+        "logo": "https://g.cricapi.com/iapi/3831-638101641377822973.webp?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-18T09:00:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "live",
+      "result": "pending"
+    },
+    {
+      "id": "07032368-9767-4950-ad34-d786da337130",
       "series": "Indian Softball Cricket League",
       "matchNo": "",
       "format": "T20",
       "teamA": {
-        "name": "Kerala Kathakali Kings Xi",
-        "code": "KER",
-        "color": "#1e3a8a"
+        "name": "Mumbai Royals",
+        "code": "MUM",
+        "color": "#ea580c"
       },
       "teamB": {
         "name": "Uttara Raptors",
@@ -297,80 +305,58 @@
         "color": "#0f766e"
       },
       "venue": "",
-      "time": "2026-12-17T09:30:00.000Z",
+      "time": "2026-12-18T09:30:00.000Z",
       "prediction": "",
       "confidence": null,
       "status": "upcoming",
       "result": "pending"
     },
     {
-      "id": "e63659c8-69a9-43f5-b240-34ea9c2cf997",
+      "id": "5831c4dd-bcdf-4a27-a22a-813547455a54",
       "series": "Indian Softball Cricket League",
       "matchNo": "",
       "format": "T20",
       "teamA": {
-        "name": "Chhattisgarh Cheetahs",
-        "code": "CHH",
-        "color": "#0369a1"
+        "name": "Hima Hawks North East",
+        "code": "HIM",
+        "color": "#1e3a8a"
       },
       "teamB": {
-        "name": "Mumbai Royals",
-        "code": "MUM",
+        "name": "Jharkhand Vanguard",
+        "code": "JHA",
         "color": "#ea580c"
       },
       "venue": "",
-      "time": "2026-12-17T11:30:00.000Z",
+      "time": "2026-12-18T11:30:00.000Z",
       "prediction": "",
       "confidence": null,
       "status": "upcoming",
       "result": "pending"
     },
     {
-      "id": "80cfa4a0-30b3-4469-bff0-6b2cc9773712",
-      "series": "Mali tour of Gambia",
-      "matchNo": "",
-      "format": "T20",
-      "teamA": {
-        "name": "Gambia",
-        "code": "GAM",
-        "color": "#ea580c"
-      },
-      "teamB": {
-        "name": "Mali",
-        "code": "ML",
-        "color": "#b91c1c"
-      },
-      "venue": "",
-      "time": "2026-12-17T13:00:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "upcoming",
-      "result": "pending"
-    },
-    {
-      "id": "a0110d19-9500-40f7-a11d-8e4f6caee9a1",
+      "id": "04f8d9fe-692e-4932-ae96-1d1fcafc4a5b",
       "series": "Indian Softball Cricket League",
       "matchNo": "",
       "format": "T20",
       "teamA": {
-        "name": "Kadhamba Kings Goa",
-        "code": "KAD",
-        "color": "#a16207"
+        "name": "Coral Strikers Lakshadweep",
+        "code": "COR",
+        "color": "#4338ca"
       },
       "teamB": {
-        "name": "Vidarbha Kesari",
-        "code": "VID",
-        "color": "#be185d"
+        "name": "Real Challengers Bengaluru",
+        "code": "REA",
+        "color": "#7c3aed"
       },
       "venue": "",
-      "time": "2026-12-17T13:30:00.000Z",
+      "time": "2026-12-18T13:30:00.000Z",
       "prediction": "",
       "confidence": null,
       "status": "upcoming",
       "result": "pending"
     },
     {
-      "id": "a300f219-f1d7-45e8-9e01-0b3b380cd7d7",
+      "id": "09fa1221-6c8d-4c24-aace-eaec6bac70c2",
       "series": "International League T20",
       "matchNo": "",
       "format": "T20",
@@ -381,37 +367,35 @@
         "logo": "https://g.cricapi.com/iapi/4146-638110225098125522.webp?w=96"
       },
       "teamB": {
-        "name": "MI Emirates",
-        "code": "MIE",
+        "name": "Gulf Giants",
+        "code": "GG",
         "color": "#be185d",
-        "logo": "https://g.cricapi.com/iapi/4188-638109569572908011.webp?w=96"
+        "logo": "https://g.cricapi.com/iapi/4187-638109569782687927.webp?w=96"
       },
       "venue": "",
-      "time": "2026-12-17T14:30:00.000Z",
+      "time": "2026-12-18T14:30:00.000Z",
       "prediction": "",
       "confidence": null,
       "status": "upcoming",
       "result": "pending"
     },
     {
-      "id": "100100b6-6b51-476c-bf30-e4e4dfdd4717",
-      "series": "Pakistan Women tour of West Indies",
+      "id": "e543081c-aaf1-4656-8bf9-5ccf8d9deee8",
+      "series": "Indian Softball Cricket League",
       "matchNo": "",
       "format": "T20",
       "teamA": {
-        "name": "Pakistan Women",
-        "code": "PAKW",
-        "color": "#86198f",
-        "logo": "https://g.cricapi.com/iapi/67-637877074931980375.webp?w=96"
+        "name": "Mp Malwa Royals",
+        "code": "MP ",
+        "color": "#ea580c"
       },
       "teamB": {
-        "name": "West Indies Women",
-        "code": "WIW",
-        "color": "#ea580c",
-        "logo": "https://g.cricapi.com/iapi/102-637877078650138806.webp?w=96"
+        "name": "Punjab Golden Fighters",
+        "code": "PUN",
+        "color": "#16a34a"
       },
       "venue": "",
-      "time": "2026-12-17T18:00:00.000Z",
+      "time": "2026-12-18T15:30:00.000Z",
       "prediction": "",
       "confidence": null,
       "status": "upcoming",
