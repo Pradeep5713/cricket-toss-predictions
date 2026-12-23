@@ -1,39 +1,85 @@
 {
-  "updated": "2026-12-22T09:47:38.709Z",
+  "updated": "2026-12-23T09:29:54.842Z",
   "matches": [
     {
-      "id": "66ef04ef-3de0-45ac-b952-ea3adf2a1296",
+      "id": "326c2a50-1e06-4aa2-9f59-aff7271fb9c4",
+      "series": "Bangladesh Women tour of New Zealand",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "Bangladesh Women",
+        "code": "BANW",
+        "color": "#b91c1c",
+        "logo": "https://g.cricapi.com/iapi/10-637877074628008258.webp?w=96"
+      },
+      "teamB": {
+        "name": "New Zealand Women",
+        "code": "NZW",
+        "color": "#16a34a",
+        "logo": "https://g.cricapi.com/iapi/58-637877077173296488.webp?w=96"
+      },
+      "venue": "",
+      "time": "2026-12-23T02:00:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "done",
+      "result": "pending"
+    },
+    {
+      "id": "3d5b1a9a-e75e-4492-8950-cfe97cca0d08",
       "series": "Big Bash League",
       "matchNo": "",
       "format": "T20",
       "teamA": {
-        "name": "Melbourne Renegades",
-        "code": "MLR",
-        "color": "#7c3aed",
-        "logo": "https://g.cricapi.com/iapi/221-637940203193119640.webp?w=96"
+        "name": "Adelaide Strikers",
+        "code": "ADS",
+        "color": "#1d4ed8",
+        "logo": "https://g.cricapi.com/iapi/105-637959255724791425.webp?w=96"
       },
       "teamB": {
-        "name": "Sydney Sixers",
-        "code": "SYS",
-        "color": "#1d4ed8",
-        "logo": "https://g.cricapi.com/iapi/282-637935045702671726.png?w=96"
+        "name": "Sydney Thunder",
+        "code": "SYT",
+        "color": "#0f766e",
+        "logo": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=96"
       },
       "venue": "",
-      "time": "2026-12-22T08:15:00.000Z",
+      "time": "2026-12-23T08:15:00.000Z",
       "prediction": "",
       "confidence": null,
       "status": "live",
       "result": "pending"
     },
     {
-      "id": "36593a01-3b97-40af-92db-cdb27d205998",
+      "id": "605227a9-48b3-452f-ac33-0d0ef1c7df89",
       "series": "Indian Softball Cricket League",
       "matchNo": "",
       "format": "T20",
       "teamA": {
+        "name": "Jharkhand Vanguard",
+        "code": "JHA",
+        "color": "#ea580c"
+      },
+      "teamB": {
         "name": "Mp Malwa Royals",
         "code": "MP ",
         "color": "#ea580c"
+      },
+      "venue": "",
+      "time": "2026-12-23T09:30:00.000Z",
+      "prediction": "",
+      "confidence": null,
+      "status": "upcoming",
+      "result": "pending"
+    },
+    {
+      "id": "4de9bd38-692c-4f33-b899-95c241c64b40",
+      "series": "Indian Softball Cricket League",
+      "matchNo": "",
+      "format": "T20",
+      "teamA": {
+        "name": "Punjab Golden Fighters",
+        "code": "PUN",
+        "color": "#16a34a"
       },
       "teamB": {
         "name": "Real Challengers Bengaluru",
@@ -41,60 +87,14 @@
         "color": "#7c3aed"
       },
       "venue": "",
-      "time": "2026-12-22T09:30:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "live",
-      "result": "pending"
-    },
-    {
-      "id": "6b1ecfda-9cf4-4159-9771-77cb7bb7e10a",
-      "series": "Indian Softball Cricket League",
-      "matchNo": "",
-      "format": "T20",
-      "teamA": {
-        "name": "Hima Hawks North East",
-        "code": "HIM",
-        "color": "#1e3a8a"
-      },
-      "teamB": {
-        "name": "South Zone Pdc",
-        "code": "SOU",
-        "color": "#dc2626"
-      },
-      "venue": "",
-      "time": "2026-12-22T11:30:00.000Z",
+      "time": "2026-12-23T11:30:00.000Z",
       "prediction": "",
       "confidence": null,
       "status": "upcoming",
       "result": "pending"
     },
     {
-      "id": "5fc6291a-72fd-4022-84cc-7e2c9410cc34",
-      "series": "India Women tour of South Africa",
-      "matchNo": "",
-      "format": "T20",
-      "teamA": {
-        "name": "India Women",
-        "code": "INDW",
-        "color": "#0369a1",
-        "logo": "https://g.cricapi.com/iapi/32-637877061328728555.webp?w=96"
-      },
-      "teamB": {
-        "name": "South Africa Women",
-        "code": "RSAW",
-        "color": "#86198f",
-        "logo": "https://g.cricapi.com/iapi/83-637877067733114809.webp?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-22T12:00:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "upcoming",
-      "result": "pending"
-    },
-    {
-      "id": "a67ec8b2-5696-42df-b7a2-d569db6eaafb",
+      "id": "024fe0cf-9684-4fdd-a644-6233a9495522",
       "series": "Indian Softball Cricket League",
       "matchNo": "",
       "format": "T20",
@@ -104,58 +104,34 @@
         "color": "#4338ca"
       },
       "teamB": {
-        "name": "Punjab Golden Fighters",
-        "code": "PUN",
-        "color": "#16a34a"
+        "name": "Hima Hawks North East",
+        "code": "HIM",
+        "color": "#1e3a8a"
       },
       "venue": "",
-      "time": "2026-12-22T13:30:00.000Z",
+      "time": "2026-12-23T13:30:00.000Z",
       "prediction": "",
       "confidence": null,
       "status": "upcoming",
       "result": "pending"
     },
     {
-      "id": "5c4e90b8-1b4a-40b4-bf1d-6e524b5cd3bc",
-      "series": "Sri Lanka tour of India",
-      "matchNo": "",
-      "format": "T20",
-      "teamA": {
-        "name": "India",
-        "code": "IND",
-        "color": "#ea580c",
-        "logo": "https://g.cricapi.com/iapi/31-637877061080567215.webp?w=96"
-      },
-      "teamB": {
-        "name": "Sri Lanka",
-        "code": "SL",
-        "color": "#4338ca",
-        "logo": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=96"
-      },
-      "venue": "",
-      "time": "2026-12-22T13:30:00.000Z",
-      "prediction": "",
-      "confidence": null,
-      "status": "upcoming",
-      "result": "pending"
-    },
-    {
-      "id": "d742cd7d-0b32-4514-82a9-573e6d6a8a3c",
+      "id": "d4f88f5f-b48f-4a3b-9c40-2a76fa30d7d2",
       "series": "Indian Softball Cricket League",
       "matchNo": "",
       "format": "T20",
       "teamA": {
-        "name": "Maharashtra Super Strikers",
-        "code": "MAH",
-        "color": "#be185d"
+        "name": "Mp Malwa Royals",
+        "code": "MP ",
+        "color": "#ea580c"
       },
       "teamB": {
-        "name": "Real Challengers Bengaluru",
-        "code": "REA",
-        "color": "#7c3aed"
+        "name": "South Zone Pdc",
+        "code": "SOU",
+        "color": "#dc2626"
       },
       "venue": "",
-      "time": "2026-12-22T15:30:00.000Z",
+      "time": "2026-12-23T15:30:00.000Z",
       "prediction": "",
       "confidence": null,
       "status": "upcoming",
